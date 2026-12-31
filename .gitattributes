@@ -1,0 +1,22 @@
+# Normalize text files to LF in the repository
+* text=auto
+
+# Scripts must keep LF line endings, even on Windows checkouts
+# (a CRLF shebang breaks "./scripts/benchmark.py" on Linux)
+*.py   text eol=lf
+*.sh   text eol=lf
+
+# Source and data files
+*.java text
+*.pddl text
+*.md   text
+*.tex  text
+*.csv  text
+
+# Binary files
+*.jar  binary
+*.pdf  binary
+*.docx binary
+*.png  binary
+*.so   binary
+VAL/Validate binary

@@ -1,0 +1,18 @@
+# Compiled files
+*.class
+classes/*
+!classes/.gitkeep
+
+# Plans written by the planner / VAL
+*.plan
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+.github/modernize/
+
+# Python
+__pycache__/
+*.pyc
+
